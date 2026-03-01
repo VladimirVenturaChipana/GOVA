@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "531448425714",
+    "project_id": "gova-f28a3",
+    "storage_bucket": "gova-f28a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:531448425714:android:1c6a1afb06bf525da1b46b",
+        "android_client_info": {
+          "package_name": "com.example.gova"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "531448425714-seo41mee19ic8k71er30pcln7vjt46p2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.gova",
+            "certificate_hash": "b22689ac7e6a4838db694802a989a6888ed04b1d"
+          }
+        },
+        {
+          "client_id": "531448425714-p8us9i3k2s4lpbm82k4oaifidi1347vp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBlv5v4YQGRqpWduXkQqXFvfZJGsqxIHyQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "531448425714-p8us9i3k2s4lpbm82k4oaifidi1347vp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "531448425714-4g3up1917r3mqj80a8vttevudusuuiip.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.gova"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
